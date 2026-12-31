@@ -1,0 +1,17 @@
+﻿Licence de Flame
+
+Copyright (c) 2026, l'auteur de Flame. Tous droits réservés, sauf ce qui suit.
+
+Vous pouvez, gratuitement :
+- installer et utiliser Flame pour votre usage personnel ;
+- en donner une copie complète et non modifiée, avec ce texte, à d'autres personnes ;
+- lire le code et le modifier pour votre propre usage.
+
+Vous ne pouvez pas vendre Flame, ni publier une version modifiée, sans l'accord de l'auteur.
+
+Flame est fourni tel quel, sans aucune garantie. Dans les limites permises par la loi, l'auteur n'est pas responsable d'une perte de données ou d'un dommage lié à son utilisation. Faites des sauvegardes.
+
+Composant d'une autre origine : Microsoft Edge WebView2, (c) Microsoft Corporation. Il garde sa propre licence, jointe au logiciel dans LICENCE-WebView2.txt.
+
+Microsoft, Windows, Word, Excel, Edge et Spotify sont des marques de leurs propriétaires. Flame n'est ni fait ni approuvé par eux.
+Les titres de films, de séries et d'animés sont cités à titre d'information. Flame ne contient ni affiche, ni extrait, ni lien de téléchargement.
