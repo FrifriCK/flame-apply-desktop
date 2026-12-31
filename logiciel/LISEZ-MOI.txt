@@ -1,0 +1,36 @@
+﻿FLAME - s'organiser, écrire, dessiner, sans Internet
+
+INSTALLER
+1. Avant d'ouvrir l'archive : clic droit sur Flame.zip, Propriétés, cochez « Débloquer » si la case est là, puis OK.
+2. Clic droit sur Flame.zip, « Extraire tout ».
+3. Dans le dossier extrait, double-cliquez sur Installer.cmd.
+4. Ouvrez Flame avec le raccourci du Bureau.
+
+Windows peut afficher « éditeur inconnu » : le logiciel est gratuit et n'est pas signé. Ne l'installez que si vous l'avez reçu de quelqu'un en qui vous avez confiance.
+
+POUR DÉBUTER
+Ouvrez Guide-Flame.pdf : tout y est expliqué pas à pas, avec des images. Le même guide est dans Flame : Réglages, Guide du débutant.
+
+IL FAUT
+Windows 11, ou Windows 10 avec Microsoft Edge WebView2 (souvent déjà présent).
+
+VOS DONNÉES
+Tout reste sur votre ordinateur, dans %LOCALAPPDATA%\Flame. Il n'y a ni compte ni serveur.
+Une copie de sauvegarde est faite chaque jour dans Documents\Sauvegardes Flame. Vous pouvez la couper dans les réglages.
+Le Journal (pages, recherches, musique, jeux) est éteint au départ. Il ne note rien tant que vous ne l'activez pas.
+N'installez pas Flame avec le Journal activé sur l'ordinateur de quelqu'un sans son accord.
+
+AFFICHES DE FILMS, SÉRIES ET ANIMÉS
+Flame est fourni sans affiches. Si vous acceptez, il les télécharge sur votre ordinateur (environ 75 Mo, 2 à 3 minutes).
+- Séries et animés : depuis TVmaze (licence CC BY-SA), rien à créer.
+- Films : depuis TMDB, avec une clé gratuite. Créez un compte sur www.themoviedb.org, puis Paramètres, API, et demandez une clé pour un usage personnel. Collez-la dans À regarder, Films, « Ajouter ma clé ». Gardez-la pour vous.
+Pour mettre votre propre image : ouvrez un titre, « Choisir une affiche ». Elle sera aussi dans vos sauvegardes.
+Pour tout enlever : en bas de À regarder, « Retirer les affiches ».
+TVmaze et TMDB voient votre adresse IP et les fiches demandées, comme pour toute visite de site. Vos notes ne sont jamais envoyées.
+Les affiches appartiennent à leurs auteurs.
+This application uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.
+
+DÉSINSTALLER
+1. Dans Journal, menu « … », choisissez « Ne plus démarrer avec Windows » si vous l'aviez activé. Fermez Flame.
+2. Supprimez le dossier %LOCALAPPDATA%\Programs\Flame et les raccourcis.
+3. Pour effacer aussi vos notes, supprimez %LOCALAPPDATA%\Flame et Documents\Sauvegardes Flame.
